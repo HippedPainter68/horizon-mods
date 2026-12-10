@@ -112,18 +112,18 @@ owners = ["HippedPainter68"]
 owner_ids = [43415838]
 license = "MIT"
 source = "https://github.com/HippedPainter68/hippeds-jei"
-icon = "icons/just_enough_items.png"
+icon = "icons/jei_hzn.png"
 screenshots = [
-    "screenshots/jei/1.png",
-    "screenshots/jei/2.png",
-    "screenshots/jei/3.png",
-    "screenshots/jei/4.png",
-    "screenshots/jei/5.png",
-    "screenshots/jei/6.png",
-    "screenshots/jei/7.png",
-    "screenshots/jei/8.png",
-    "screenshots/jei/9.png",
-    "screenshots/jei/10.png",
+    "screenshots/jei_hzn/1.png",
+    "screenshots/jei_hzn/2.png",
+    "screenshots/jei_hzn/3.png",
+    "screenshots/jei_hzn/4.png",
+    "screenshots/jei_hzn/5.png",
+    "screenshots/jei_hzn/6.png",
+    "screenshots/jei_hzn/7.png",
+    "screenshots/jei_hzn/8.png",
+    "screenshots/jei_hzn/9.png",
+    "screenshots/jei_hzn/10.png",
 ]
 categories = ["utility"]
 tags = ["jei", "recipes", "items", "search", "bookmarks", "crafting", "port"]
