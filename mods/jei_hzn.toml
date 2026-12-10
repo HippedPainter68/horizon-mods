@@ -122,8 +122,6 @@ screenshots = [
     "screenshots/jei_hzn/6.png",
     "screenshots/jei_hzn/7.png",
     "screenshots/jei_hzn/8.png",
-    "screenshots/jei_hzn/9.png",
-    "screenshots/jei_hzn/10.png",
 ]
 categories = ["utility"]
 tags = ["jei", "recipes", "items", "search", "bookmarks", "crafting", "port"]
