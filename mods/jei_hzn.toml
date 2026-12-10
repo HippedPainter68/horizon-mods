@@ -99,7 +99,7 @@ JEI's language files ship inside the package — 31 of them, including English a
 
 ### Source, licence and multiplayer
 
-The source is https://gitlab.com/HippedPainter68/horizon-jei, MIT. A port of mezz's JEI: his copyright notice stays
+The source is https://github.com/HippedPainter68/hippeds-jei, MIT. A port of mezz's JEI: his copyright notice stays
 in the package's `LICENSE`, JEI's language files and GUI sprites ship inside it under that licence, and the source
 README links the original. No Minecraft code, textures or data tables: items, recipes, tags, model data and burn
 times are read at runtime from the player's own game files.
@@ -111,7 +111,7 @@ authors = ["mezz", "DeportedToHell", "Horizon JEI contributors"]
 owners = ["HippedPainter68"]
 owner_ids = [43415838]
 license = "MIT"
-source = "https://gitlab.com/HippedPainter68/horizon-jei"
+source = "https://github.com/HippedPainter68/hippeds-jei"
 icon = "icons/just_enough_items.png"
 screenshots = [
     "screenshots/jei/1.png",
