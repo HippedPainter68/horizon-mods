@@ -1,9 +1,9 @@
-id = "jei"
+id = "jei_hzn"
 kind = "native-mod"
-name = "Just Enough Items"
+name = "Hippeds Just Enough Items for Horizon"
 summary = "The item and recipe viewer from Java Edition, ported to Horizon: search every item, look up recipes and uses, and move ingredients into the open station."
 description = """
-**Just Enough Items for Horizon, written in Rust.** A native port of [JEI](https://github.com/mezz/JustEnoughItems)
+**Hippeds Just Enough Items for Horizon, written in Rust.** A native port of [JEI](https://github.com/mezz/JustEnoughItems)
 for Minecraft: Java Edition 26.3 — the item list beside every container, recipe and use lookups for every vanilla
 station, JEI's search syntax, bookmarks, hidden ingredients, an edit mode, a 20-row configuration panel, 24 key
 bindings and a plugin API for other native mods.
@@ -127,9 +127,9 @@ categories = ["utility"]
 tags = ["jei", "recipes", "items", "search", "bookmarks", "crafting", "port"]
 
 [[versions]]
-version = "0.10.10"
-published = "2026-12-09"
+version = "0.10.11"
+published = "2026-12-10"
 game = "26.3"
-file = "jei-0.10.10.hmod"
-sha256 = "87233dcf6f376a25b3293363fab23e1106b5ea6c45d8a222be180727b0e116bd"
-changelog = "First submission. 24 keys with JEI's defaults, 20 configuration rows with a search field, the full recipe and use lookup, transfer to vanilla stations and to plugin machines, bookmarks, hidden ingredients, edit mode, a plugin API for other native mods and the server-side `/jei give`. Builds on Nightly 2026-11-22 (2b77287) with Mixins e59da90."
+file = "jei_hzn-0.10.11.hmod"
+sha256 = "4f7396c3915205036886d50b33162799786811a787f8cb676ecd4004efd2c2ef"
+changelog = "Renamed to jei_hzn (the id jei is archived under its original author) and to Hippeds Just Enough Items for Horizon. Everything else is the 0.10.10 feature set. Builds on Nightly 2026-11-22 (2b77287) with Mixins e59da90."
