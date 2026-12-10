@@ -109,7 +109,7 @@ server — nothing is given on a server that has not made the player an operator
 """
 authors = ["mezz", "DeportedToHell", "Horizon JEI contributors"]
 owners = ["HippedPainter68"]
-owner_ids = [43415838]
+owner_ids = [250530518]
 license = "MIT"
 source = "https://github.com/HippedPainter68/hippeds-jei"
 icon = "icons/jei_hzn.png"
